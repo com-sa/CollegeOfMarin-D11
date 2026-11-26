@@ -9,14 +9,14 @@
         }
     ],
     "require": {
-        "drupal/core-recommended": "11.4.13",
-        "drupal/core-composer-scaffold": "11.4.13",
+        "drupal/core-recommended": "11.4.14",
+        "drupal/core-composer-scaffold": "11.4.14",
         "drupal/shield": "1.11.0",
         "drupal/media_bulk_upload": "3.0.6",
         "asm89/stack-cors": "v2.4.0",
         "composer/semver": "3.4.4",
         "doctrine/lexer": "3.0.3",
-        "drupal/core": "11.4.13",
+        "drupal/core": "11.4.14",
         "drupal/dropzonejs": "2.11.0",
         "egulias/email-validator": "4.0.4",
         "guzzlehttp/guzzle": "7.16.3",
@@ -75,8 +75,8 @@
         "symfony/var-dumper": "v7.4.22",
         "symfony/var-exporter": "v7.4.22",
         "symfony/yaml": "v7.4.23",
-        "twig/html-extra": "v3.29.0",
-        "twig/twig": "v3.30.0"
+        "twig/html-extra": "v3.31.1",
+        "twig/twig": "v3.31.1"
     },
     "extra": {
         "_README": "To make a custom upstream, clone this repository and add any dependencies to be provided by this upstream to this composer.json file. Leave the root-level composer.json file for the exclusive use of each individual site; do not modify it after your custom upstream has been published. See https://pantheon.io/docs/create-custom-upstream for more information."
