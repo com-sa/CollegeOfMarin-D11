@@ -19,7 +19,8 @@
     },
     "config": {
         "allow-plugins": {
-            "drupal/core-composer-scaffold": true
+            "drupal/core-composer-scaffold": true,
+            "symfony/runtime": true
         }
     }
 }
