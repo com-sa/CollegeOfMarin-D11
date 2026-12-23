@@ -12,7 +12,10 @@
         "drupal/core-recommended": "^11.2",
         "drupal/core-composer-scaffold": "11.5.1",
         "drupal/shield": "^1.10",
-        "drupal/media_bulk_upload": "^3.0"
+        "drupal/media_bulk_upload": "^3.0",
+        "drupal/csp": "2.3.1",
+        "drupal/hotjar": "4.0.3",
+        "drupal/redirect": "1.14"
     },
     "extra": {
         "_README": "To make a custom upstream, clone this repository and add any dependencies to be provided by this upstream to this composer.json file. Leave the root-level composer.json file for the exclusive use of each individual site; do not modify it after your custom upstream has been published. See https://pantheon.io/docs/create-custom-upstream for more information."
